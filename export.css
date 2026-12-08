@@ -1,0 +1,74 @@
+:root {
+    color-scheme: light;
+    font: 15px/1.6 system-ui, "Microsoft YaHei", sans-serif;
+    color: #15243a;
+    background: #f1f5fa;
+    accent-color: #1757a5;
+}
+
+* { box-sizing: border-box; }
+body { margin: 0; }
+main { width: min(820px, calc(100% - 32px)); margin: 40px auto; }
+header, .section-header, .controls { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; }
+header, .section-header { justify-content: space-between; }
+header { margin-bottom: 20px; }
+h1, h2, p { margin: 0; }
+h1 { font-size: clamp(25px, 4vw, 33px); }
+h2 { font-size: 18px; }
+p, #selection, small { color: #4b5c72; }
+a { color: #1757a5; }
+
+section {
+    margin: 14px 0;
+    padding: 20px;
+    background: white;
+    border: 1px solid #dce5ef;
+    border-radius: 12px;
+}
+
+section > p { margin-top: 8px; }
+button {
+    padding: 8px 13px;
+    border: 1px solid #b6c7db;
+    border-radius: 6px;
+    background: white;
+    color: #153d70;
+    font: inherit;
+    cursor: pointer;
+}
+
+button:not(:disabled):hover { background: #eaf2fb; }
+button.primary { background: #1757a5; border-color: #1757a5; color: white; }
+button.primary:not(:disabled):hover { background: #104586; }
+button:disabled { opacity: 0.55; cursor: default; }
+:focus-visible { outline: 2px solid #1757a5; outline-offset: 3px; }
+[hidden] { display: none !important; }
+
+#courses {
+    margin: 12px 0 0;
+    padding: 4px 10px;
+    min-width: 0;
+    max-height: 37vh;
+    overflow: auto;
+    border: 1px solid #dce5ef;
+    border-radius: 6px;
+}
+
+.course {
+    display: grid;
+    grid-template-columns: auto minmax(0, 1fr);
+    align-items: baseline;
+    gap: 8px;
+    padding: 8px;
+    cursor: pointer;
+}
+
+.course:hover { background: #f1f6fd; }
+.course + .course { border-top: 1px solid #e7edf4; }
+.course span { overflow-wrap: anywhere; }
+.course small { display: block; }
+.controls { margin-top: 12px; }
+.actions { margin-top: 18px; }
+progress { width: 100%; margin-top: 10px; }
+#events { padding-left: 1.45em; max-height: 31vh; overflow: auto; margin-bottom: 0; }
+.error { color: #982f26; }

@@ -1,0 +1,15 @@
+{
+    "manifest_version": 3,
+    "name": "智云课堂批量导出",
+    "version": "1.0.3",
+    "description": "从我的课程选择要导出的课程，将每次课的课件和语音原文保存为 Word 文件。",
+    "minimum_chrome_version": "120",
+    "permissions": ["cookies", "scripting"],
+    "host_permissions": [
+        "https://classroom.zju.edu.cn/*",
+        "https://education.cmc.zju.edu.cn/*",
+        "https://yjapi.cmc.zju.edu.cn/*"
+    ],
+    "action": { "default_title": "打开智云课堂批量导出" },
+    "background": { "service_worker": "background.js" }
+}

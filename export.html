@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>智云课堂批量导出</title>
+    <link rel="stylesheet" href="export.css">
+    <script type="module" src="export.mjs"></script>
+</head>
+<body>
+    <main>
+        <header>
+            <h1>智云课堂批量导出</h1>
+            <a href="https://classroom.zju.edu.cn/" target="_blank" rel="noopener">打开智云课堂 ↗</a>
+        </header>
+        <section aria-labelledby="courses-heading">
+            <div class="section-header">
+                <h2 id="courses-heading">我的课程</h2>
+                <button type="button" id="reload">重新读取</button>
+            </div>
+            <p id="course-status" role="status">正在读取课程…</p>
+            <fieldset id="courses" aria-label="可选择的课程" hidden></fieldset>
+        </section>
+        <section aria-labelledby="export-heading">
+            <h2 id="export-heading">保存设置</h2>
+            <p>每次课保存为一份 Word 文件，包含 PPT 课件和语音识别原文。</p>
+            <div class="controls">
+                <button type="button" id="choose-folder">选择保存目录</button>
+                <span id="folder" aria-live="polite">尚未选择目录</span>
+            </div>
+            <div class="controls actions">
+                <button type="button" id="start" class="primary" disabled>导出所选课程</button>
+                <button type="button" id="cancel" hidden>停止</button>
+                <span id="selection">已选 0 门课</span>
+            </div>
+        </section>
+        <section id="results" aria-labelledby="results-heading" hidden>
+            <h2 id="results-heading">导出进度</h2>
+            <p id="run-status" role="status"></p>
+            <progress id="progress" aria-label="课次处理进度"></progress>
+            <ul id="events" aria-label="导出结果"></ul>
+        </section>
+    </main>
+</body>
+</html>
