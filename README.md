@@ -5,7 +5,7 @@
 
 ## 安装或更新
 
-1. 从本仓库的 **Releases** 下载 **Source code (zip)**，也可以使用本地安装包 `智云课堂批量导出-v1.0.3.zip`。解压后找到直接包含 `manifest.json` 的文件夹，并放在固定位置。
+1. 从本仓库的 **Releases** 下载 **Source code (zip)**，解压后找到直接包含 `manifest.json` 的文件夹，并放在固定位置。
 2. 在 Edge 地址栏打开 `edge://extensions`，开启 **开发人员模式**。
 3. 点击 **加载解压缩的扩展**，选择含 `manifest.json` 的文件夹。
 4. 从工具栏的 **扩展** 菜单打开 **智云课堂批量导出**。
